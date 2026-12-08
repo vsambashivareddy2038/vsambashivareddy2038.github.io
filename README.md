@@ -5,7 +5,7 @@ Static site: `index.html` + `assets/`. No build step.
 ```
 index.html
 assets/
-  V_Samba_Shiva_Reddy_Resume.pdf   <- resume (replace to update)
+  V_Samba_Shiva_Reddy_Resume.pdf   <- resume 
   og-image.png                     <- social preview image
   screenshots/                     <- 15 project screenshots
 ```
